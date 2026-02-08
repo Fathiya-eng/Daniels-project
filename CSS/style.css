@@ -1,0 +1,783 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+/*===================================== NAVBAR ==================================*/
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: white;
+    color: #000;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.navbar-nav {
+    gap: 20px;
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+    width: 100%;
+}
+
+/*================================== Home Section ===============================*/
+.home-sec {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    background-image: url(../ASSETS/imgi_11_bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.home-sec::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.63);
+    z-index: 1;
+}
+
+.home-content {
+    position: relative;
+    text-align: center;
+    color: white;
+    z-index: 2;
+    font-family: "Montserrat", sans-serif;
+}
+
+.header h2 {
+    font-size: 50px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.header h3 {
+    font-size: 60px;
+    font-weight: 200;
+    margin: 10px 0 0 0;
+}
+
+.typing::after {
+    content: "Larry Daniels";
+    animation: words 8s infinite, typing 3s steps(14) infinite;
+    border-right: 3px solid #fff;
+    white-space: nowrap;
+    overflow: hidden;
+    display: inline-block;
+    vertical-align: bottom;
+}
+
+@keyframes typing {
+    0% {
+        width: 0
+    }
+
+    40% {
+        width: 14ch
+    }
+
+    60% {
+        width: 14ch
+    }
+
+    100% {
+        width: 0
+    }
+}
+
+@keyframes words {
+
+    0%,
+    33% {
+        content: "Larry Daniels";
+    }
+
+    34%,
+    66% {
+        content: "Developer";
+    }
+
+    67%,
+    100% {
+        content: "Designer";
+    }
+}
+
+.sm-icon {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.sm-icon span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    line-height: 35px;
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    transition: 0.3s;
+}
+
+/*================================= About Section ===============================*/
+.about-sec {
+    background-color: #fff;
+}
+
+.img-about img {
+    border-radius: 0;
+    width: 100%;
+    height: auto;
+}
+
+.content-about h3 {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.sub-title {
+    color: #999;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.content-about p {
+    color: #748182;
+    line-height: 1.8;
+   
+}
+
+.progress {
+    height: 26px;
+    background-color: #f1f1f1;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0;
+    background-color: #1c1c1c;
+    border-radius: 5px;
+    position: relative;
+    animation-duration: 1.5s;
+    animation-fill-mode: forwards;
+}
+
+.progress-bar .skill-name,
+.progress-bar .skill-percent {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.progress-bar .skill-name {
+    left: 15px;
+}
+
+.progress-bar .skill-percent {
+    right: 15px;
+}
+
+.web {
+    animation-name: webFill;
+}
+
+.brand {
+    animation-name: brandFill;
+}
+
+.dev {
+    animation-name: devFill;
+}
+
+@keyframes webFill {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 95%;
+    }
+}
+
+@keyframes brandFill {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 80%;
+    }
+}
+
+@keyframes devFill {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 90%;
+    }
+}
+
+.btn-about .btn1,
+.btn-about .btn2 {
+    padding: 12px 32px;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-about .btn1 {
+    background-color: #1c1c1c;
+    color: #fff;
+    border: 1px solid #1c1c1c;
+}
+
+.btn-about .btn1:hover {
+    background-color: transparent;
+    color: #1c1c1c;
+}
+
+.btn-about .btn2 {
+    background-color: transparent;
+    color: #1c1c1c;
+    border: 1px solid #1c1c1c;
+}
+
+.btn-about .btn2:hover {
+    background-color: #1c1c1c;
+    color: #fff;
+}
+
+/*================================== Services Section ============================*/
+.service-sec {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #f7f7f7;
+    overflow: hidden;
+}
+
+.header-ser h4 {
+    margin-top: 100px;
+    text-align: center;
+    font-weight: 900;
+    font-size: 40px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-card {
+    border: none;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card .icon-ser {
+    margin-bottom: 20px;
+    padding: 20px;
+    width: 30px;
+    height: 30px;
+    line-height: 70px;
+    background: #f4f4f4d2;
+    border-radius: 50%;
+    transition: all 1s ease;
+    color: black;
+}
+
+.card .icon-ser:hover {
+    background: black;
+    color: white;
+    transform: scale(1.1);
+}
+
+.service-card .card-title {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.service-card .card-text {
+    font-size: 14px;
+    color: #748182;
+}
+
+/*================================== Works Section ==============================*/
+.works-sec {
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.text-center h3 {
+    margin-top: 100px;
+    text-align: center;
+    font-weight: 900;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+
+.filtering label {
+  margin: 0 15px;
+  font-weight: 700;
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.filtering label::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #000;
+  transition: 0.3s;
+}
+
+input#all:checked ~ .filtering label[for="all"]::after,
+input#brand:checked ~ .filtering label[for="brand"]::after,
+input#web:checked ~ .filtering label[for="web"]::after,
+input#graphic:checked ~ .filtering label[for="graphic"]::after {
+  width: 100%;
+}
+
+.items {
+  display: block;
+}
+
+#all:checked ~ .gallery .items {
+  display: block;
+}
+
+
+#brand:checked ~ .gallery .items {
+  display: none;
+}
+
+#brand:checked ~ .gallery .brand {
+  display: block;
+}
+
+
+#web:checked ~ .gallery .items {
+  display: none;
+}
+
+#web:checked ~ .gallery .web {
+  display: block;
+}
+
+
+#graphic:checked ~ .gallery .items {
+  display: none;
+}
+
+#graphic:checked ~ .gallery .graphic {
+  display: block;
+}
+
+.portfolio-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-card img {
+  width: 100%;
+  display: block;
+}
+
+.portfolio-overlay {
+  position: absolute;
+  inset: 5px;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.portfolio-card:hover .portfolio-overlay {
+  opacity: 1;
+}
+
+.portfolio-overlay h6 {
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.portfolio-overlay .icons a {
+  width: 35px;
+  height: 35px;
+  background: #000;
+  color: #fff;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5px;
+  transition: 0.3s;
+}
+
+.portfolio-overlay .icons a:hover {
+  background: white;
+  color: black;
+  border: 1px solid black;
+}
+
+/*================================= Clients Section =============================*/
+.clients-sec {
+    background-color: #f7f7f7;
+}
+
+.content-clients h3 {
+    margin-top: 100px;
+    text-align: center;
+    font-weight: 900;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.clients-box {
+    position: relative;
+    max-width: 750px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.clients-slider {
+    display: flex;
+    transition: transform 0.7s ease-in-out;
+}
+
+.img-clients {
+    flex: 0 0 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.img-clients img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.clients-box p {
+    color: #748182;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.clients-box h6 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.clients-box span {
+    font-size: 12px;
+    color: #748182;
+    font-weight: 600;
+}
+
+.dots {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: #ccc;
+    border-radius: 50%;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dot:hover {
+    background: #869791;
+}
+
+#slide1:checked~.clients-slider {
+    transform: translateX(0%);
+}
+
+#slide2:checked~.clients-slider {
+    transform: translateX(-100%);
+}
+
+#slide3:checked~.clients-slider {
+    transform: translateX(-200%);
+}
+
+#slide1:checked~.dots label[for="slide1"],
+#slide2:checked~.dots label[for="slide2"],
+#slide3:checked~.dots label[for="slide3"] {
+    background: #869791;
+}
+
+.clients-box input[type="radio"] {
+    display: none;
+}
+
+
+/*================================= Numbers Section ==============================*/
+.numbers-sec {
+    padding: 100px 0;
+}
+.numbers-sec .icon {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+.numbers-sec h3 {
+    font-weight: 900;
+    margin-top: 5px; 
+    margin-bottom: 15px;
+}
+.numbers-sec p {
+    font-weight: 600;
+}
+/*=================================== Team Section ==============================*/
+.team-sec {
+    background: #f7f7f7;
+}
+
+.team-sec h4 {
+    margin-top: 100px;
+    text-align: center;
+    font-weight: 900;
+    font-size: 40px;
+    margin-bottom: 80px;
+
+}
+
+.team-card {
+    background: #f7f7f7;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-6px);
+}
+
+.team-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.team-img img {
+    width: 100%;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.team-card:hover .team-img img {
+    transform: scale(1.1);
+}
+
+.team-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: rotateY(180deg) scale(0.5);
+    transition: 0.5s ease;
+}
+
+.team-card:hover .team-overlay {
+    opacity: 1;
+    transform: rotateY(0deg) scale(1);
+}
+
+.team-overlay .team-icons {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #000;
+    color: #fff;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.team-overlay .team-icons:hover {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid black;
+}
+
+.team-info {
+    background-color: #494747;
+    color: white;
+    padding: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.team-info h5 {
+    margin-bottom: 5px;
+    font-weight: 500;
+    font-size: 28px;
+}
+
+.team-info span {
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/*================================== Contact Section ============================*/
+.contact-sec {
+    padding: 60px 0;
+    width: 100%;
+    background: #fff;
+    color: #444;
+    font-family: "Poppins", sans-serif;
+}
+
+
+.section-title {
+    margin-top: 100px;
+    text-align: center;
+    font-weight: 900;
+    font-size: 40px;
+    margin-bottom: 80px;
+}
+
+.contact-card .icon {
+    color: #222;
+    margin: auto;
+    width: 60px;
+    height: 60px;
+    background: #f4f4f4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    transition: all 0.5s;
+}
+
+.contact-card:hover .icon {
+    background: #000;
+    color: #fff;
+}
+
+.contact-card h5 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.contact-card p {
+    font-size: .95rem;
+    color: #666;
+    margin-top: 4px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    border: none;
+    background: #f3f3f3;
+    padding: 14px;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.btn-dark {
+    background: black;
+    color: white;
+    border: none;
+    font-size: 14px;
+    padding: 10px 30px;
+    border-radius: 5px;
+    transition: all 0.5s;
+    display: flex;
+    justify-content: start;
+}
+
+.btn-dark:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+
+/*===================================== Footer ==================================*/
+footer {
+    background: #1c1c1c;
+    padding: 30px;
+}
+
+footer p {
+    color: rgba(195, 206, 205, 0.644);
+    font-size: 13px;
+    word-spacing: 2px;
+}
